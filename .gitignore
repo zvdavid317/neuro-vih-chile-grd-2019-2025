@@ -1,0 +1,8 @@
+# Bases GRD originales y cohortes individuales: NO se versionan
+datos/
+salidas_privadas/
+*.rds
+*.zip
+*.rar
+.Rhistory
+.RData
