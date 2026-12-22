@@ -1,0 +1,31 @@
+cod_servicio,servicio_salud,region,macrozona
+101,ARICA,Arica y Parinacota,Norte
+102,IQUIQUE,Tarapacá,Norte
+103,ANTOFAGASTA,Antofagasta,Norte
+104,ATACAMA,Atacama,Norte
+105,COQUIMBO,Coquimbo,Norte
+106,VALPARAISO SAN ANTONIO,Valparaíso,Centro
+107,VIÑA DEL MAR QUILLOTA,Valparaíso,Centro
+108,ACONCAGUA,Valparaíso,Centro
+109,METROPOLITANO NORTE,Metropolitana,RM
+110,METROPOLITANO OCCIDENTE,Metropolitana,RM
+111,METROPOLITANO CENTRAL,Metropolitana,RM
+112,METROPOLITANO ORIENTE,Metropolitana,RM
+113,METROPOLITANO SUR,Metropolitana,RM
+114,METROPOLITANO SURORIENTE,Metropolitana,RM
+115,LIBERTADOR B. O HIGGINS,O'Higgins,Centro
+116,DEL MAULE,Maule,Centro
+117,ÑUBLE,Ñuble,Sur
+118,CONCEPCIÓN,Biobío,Sur
+119,TALCAHUANO,Biobío,Sur
+120,BIOBIO,Biobío,Sur
+121,ARAUCANÍA SUR,La Araucanía,Sur
+122,VALDIVIA,Los Ríos,Sur
+123,OSORNO,Los Lagos,Sur
+124,DEL RELONCAVÍ,Los Lagos,Sur
+125,AYSEN,Aysén,Sur
+126,MAGALLANES,Magallanes,Sur
+128,ARAUCO,Biobío,Sur
+129,ARAUCANÍA NORTE,La Araucanía,Sur
+133,CHILOÉ,Los Lagos,Sur
+200,ARAUCANÍA SUR,La Araucanía,Sur
