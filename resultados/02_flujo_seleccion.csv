@@ -1,0 +1,12 @@
+paso,n
+1. Egresos totales GRD,6940528
+"2. Egresos con código de VIH (B20-B24, Z21)",36250
+3. Episodios de hospitalización (traslados unidos),35169
+4. Episodios con evento neuro-infeccioso (núcleo),2287
+5. Primer episodio por paciente-año,2035
+6. Excluidos: menores de 15 años,15
+7. Cohorte principal (15 años o más),2020
+"7b. Ídem, toxoplasmosis estricta (sensibilidad)",1812
+Cohorte: edad desconocida (conservados),0
+Cohorte: casos con más de una entidad (se cuentan en cada una),166
+Exploratorio: episodios con G03/G04 sin entidad del núcleo,220

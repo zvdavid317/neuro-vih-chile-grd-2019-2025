@@ -1,0 +1,64 @@
+anio,entidad,casos,fallecidos,egresos_vih,letalidad_pct
+2019,cripto,59,10,5569,16.9
+2020,cripto,56,16,4281,28.6
+2021,cripto,48,12,4433,25
+2022,cripto,40,11,4936,27.5
+2023,cripto,55,16,5399,29.1
+2024,cripto,55,14,5740,25.5
+2025,cripto,70,16,5892,22.9
+2019,encef_vih,73,14,5569,19.2
+2020,encef_vih,49,11,4281,22.4
+2021,encef_vih,51,14,4433,27.5
+2022,encef_vih,57,8,4936,14
+2023,encef_vih,49,10,5399,20.4
+2024,encef_vih,61,14,5740,23
+2025,encef_vih,63,11,5892,17.5
+2019,lmp,26,5,5569,19.2
+2020,lmp,25,3,4281,12
+2021,lmp,22,4,4433,18.2
+2022,lmp,22,3,4936,13.6
+2023,lmp,30,1,5399,3.3
+2024,lmp,27,4,5740,14.8
+2025,lmp,35,3,5892,8.6
+2019,neurosifilis,97,6,5569,6.2
+2020,neurosifilis,77,4,4281,5.2
+2021,neurosifilis,78,4,4433,5.1
+2022,neurosifilis,81,5,4936,6.2
+2023,neurosifilis,80,5,5399,6.2
+2024,neurosifilis,94,3,5740,3.2
+2025,neurosifilis,86,6,5892,7
+2019,nucleo,333,51,5569,15.3
+2020,nucleo,268,53,4281,19.8
+2021,nucleo,259,51,4433,19.7
+2022,nucleo,269,40,4936,14.9
+2023,nucleo,283,47,5399,16.6
+2024,nucleo,302,48,5740,15.9
+2025,nucleo,306,39,5892,12.7
+2019,nucleo_estricto (sensibilidad),310,48,5569,15.5
+2020,nucleo_estricto (sensibilidad),241,46,4281,19.1
+2021,nucleo_estricto (sensibilidad),231,49,4433,21.2
+2022,nucleo_estricto (sensibilidad),234,37,4936,15.8
+2023,nucleo_estricto (sensibilidad),246,40,5399,16.3
+2024,nucleo_estricto (sensibilidad),264,43,5740,16.3
+2025,nucleo_estricto (sensibilidad),286,39,5892,13.6
+2019,tb_snc,29,10,5569,34.5
+2020,tb_snc,24,9,4281,37.5
+2021,tb_snc,21,6,4433,28.6
+2022,tb_snc,20,5,4936,25
+2023,tb_snc,25,8,5399,32
+2024,tb_snc,19,7,5740,36.8
+2025,tb_snc,19,2,5892,10.5
+2019,toxo,71,12,5569,16.9
+2020,toxo,58,15,4281,25.9
+2021,toxo,59,14,4433,23.7
+2022,toxo,73,9,4936,12.3
+2023,toxo,69,13,5399,18.8
+2024,toxo,72,16,5740,22.2
+2025,toxo,68,7,5892,10.3
+2019,toxo_estricta (sensibilidad),43,9,5569,20.9
+2020,toxo_estricta (sensibilidad),28,8,4281,28.6
+2021,toxo_estricta (sensibilidad),29,12,4433,41.4
+2022,toxo_estricta (sensibilidad),30,4,4936,13.3
+2023,toxo_estricta (sensibilidad),30,6,5399,20
+2024,toxo_estricta (sensibilidad),25,7,5740,28
+2025,toxo_estricta (sensibilidad),43,6,5892,14

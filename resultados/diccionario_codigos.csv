@@ -1,0 +1,221 @@
+grupo,sistema,uso,codigo,descripcion
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20,"Enfermedad por virus de la inmunodeficiencia humana [VIH], resultante en enfermedades infecciosas y parasitarias"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.0,"Enfermedad por VIH, resultante en infección por micobacterias"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.1,"Enfermedad por VIH, resultante en otras infecciones bacterianas"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.2,"Enfermedad por VIH, resultante en enfermedad por citomegalovirus"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.3,"Enfermedad por VIH, resultante en otras infecciones virales"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.4,"Enfermedad por VIH, resultante en candidiasis"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.5,"Enfermedad por VIH, resultante en otras micosis"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.6,"Enfermedad por VIH, resultante en neumonía por Pneumocystis jirovecii"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.7,"Enfermedad por VIH, resultante en infecciones múltiples"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.8,"Enfermedad por VIH, resultante en otras enfermedades infecciosas o parasitarias"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B20.9,"Enfermedad por VIH, resultante en enfermedad infecciosa o parasitaria no especificada"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21,"Enfermedad por virus de la inmunodeficiencia humana [VIH], resultante en tumores malignos"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.0,"Enfermedad por VIH, resultante en sarcoma de Kaposi"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.1,"Enfermedad por VIH, resultante en linfoma de Burkitt"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.2,"Enfermedad por VIH, resultante en otros tipos de linfoma no Hodgkin"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.3,"Enfermedad por VIH, resultante en otros tumores malignos del tejido linfoide, hematopoyético y tejidos relacionados"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.7,"Enfermedad por VIH, resultante en tumores malignos múltiples"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.8,"Enfermedad por VIH, resultante en otros tumores malignos"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B21.9,"Enfermedad por VIH, resultante en tumores malignos no especificados"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B22,"Enfermedad por virus de la inmunodeficiencia humana [VIH], resultante en otras enfermedades especificadas"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B22.0,"Enfermedad por VIH, resultante en encefalopatía"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B22.1,"Enfermedad por VIH, resultante en neumonitis linfoide intersticial"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B22.2,"Enfermedad por VIH, resultante en síndrome caquéctico"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B22.7,"Enfermedad por VIH, resultante en enfermedades múltiples clasificadas en otra parte"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B23,"Enfermedad por virus de la inmunodeficiencia humana [VIH], resultante en otras afecciones"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B23.0,Síndrome de infección aguda debida a VIH
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B23.1,"Enfermedad por VIH, resultante en linfadenopatía generalizada (persistente)"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B23.2,"Enfermedad por VIH, resultante en anormalidades inmunológicas y hematológicas, no clasificadas en otra parte"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B23.8,"Enfermedad por VIH, resultante en otras afecciones especificadas"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,B24,"Enfermedad por virus de la inmunodeficiencia humana [VIH], sin otra especificación"
+Población: VIH,CIE-10,Cualquier posición diagnóstica,Z21,Estado de infección asintomática por el virus de la inmunodeficiencia humana [VIH]
+Toxoplasmosis cerebral,CIE-10,Principal y estricta,B58.2,Meningoencefalitis debida a toxoplasma (G05.2*)
+Toxoplasmosis cerebral,CIE-10,"Principal, solo con marcador de SNC",B58.8,Toxoplasmosis con otro órgano afectado
+Toxoplasmosis cerebral,CIE-10,"Principal, solo con marcador de SNC",B58.9,"Toxoplasmosis, no especificada"
+Toxoplasmosis cerebral,CIE-10,"Manifestación (asterisco), junto a cualquier B58",G05.2,"Encefalitis, mielitis y encefalomielitis en otras enfermedades infecciosas y parasitarias clasificadas en otra parte"
+Criptococosis meníngea,CIE-10,B45.1; o B45.x + G02.1,B45.1,Criptococosis cerebral
+Criptococosis meníngea,CIE-10,B45.1; o B45.x + G02.1,G02.1,Meningitis en micosis
+TB del SNC,CIE-10,Cualquier A17.x,A17,Tuberculosis del sistema nervioso
+TB del SNC,CIE-10,Cualquier A17.x,A17.0,Meningitis tuberculosa (G01*)
+TB del SNC,CIE-10,Cualquier A17.x,A17.1,Tuberculoma meníngeo (G07*)
+TB del SNC,CIE-10,Cualquier A17.x,A17.8,Otras tuberculosis del sistema nervioso
+TB del SNC,CIE-10,Cualquier A17.x,A17.9,"Tuberculosis del sistema nervioso, no especificada (G99.8*)"
+Neurosífilis,CIE-10,A52.1–A52.3,A52.1,Neurosífilis sintomática
+Neurosífilis,CIE-10,A52.1–A52.3,A52.2,Neurosífilis asintomática
+Neurosífilis,CIE-10,A52.1–A52.3,A52.3,Neurosífilis no especificada
+LMP,CIE-10,A81.2,A81.2,Leucoencefalopatía multifocal progresiva
+Encefalopatía por VIH,CIE-10,B22.0,B22.0,"Enfermedad por VIH, resultante en encefalopatía"
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G03,Meningitis debida a otras causas y a las no especificadas
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G03.0,Meningitis apiógena
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G03.1,Meningitis crónica
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G03.2,Meningitis recurrente benigna [Mollaret]
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G03.8,Meningitis debidas a otras causas especificadas
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G03.9,"Meningitis, no especificada"
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G04,"Encefalitis, mielitis y encefalomielitis"
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G04.0,Encefalitis aguda diseminada
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G04.1,Paraplejía espástica tropical
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G04.2,"Meningoencefalitis y meningomielitis bacterianas, no clasificadas en otra parte"
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G04.8,"Otras encefalitis, mielitis y encefalomielitis"
+Exploratorio: meningitis/encefalitis NE,CIE-10,Fuera del núcleo,G04.9,"Encefalitis, mielitis y encefalomielitis, no especificadas"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00,"Meningitis bacteriana, no clasificada en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00.0,Meningitis por hemófilos
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00.1,Meningitis neumocócica
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00.2,Meningitis estreptocócica
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00.3,Meningitis estafilocócica
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00.8,Otras meningitis bacterianas
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G00.9,"Meningitis bacteriana, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G01,Meningitis en enfermedades bacterianas clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G02,Meningitis en otras enfermedades infecciosas y parasitarias clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G02.0,Meningitis en enfermedades virales clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G02.1,Meningitis en micosis
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G02.8,Meningitis en otras enfermedades infecciosas y parasitarias especificadas clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G03,Meningitis debida a otras causas y a las no especificadas
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G03.0,Meningitis apiógena
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G03.1,Meningitis crónica
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G03.2,Meningitis recurrente benigna [Mollaret]
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G03.8,Meningitis debidas a otras causas especificadas
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G03.9,"Meningitis, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G04,"Encefalitis, mielitis y encefalomielitis"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G04.0,Encefalitis aguda diseminada
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G04.1,Paraplejía espástica tropical
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G04.2,"Meningoencefalitis y meningomielitis bacterianas, no clasificadas en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G04.8,"Otras encefalitis, mielitis y encefalomielitis"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G04.9,"Encefalitis, mielitis y encefalomielitis, no especificadas"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G06,Absceso y granuloma intracraneal e intrarraquídeo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G06.0,Absceso y granuloma intracraneal
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G06.1,Absceso y granuloma intrarraquídeo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G06.2,"Absceso extradural y subdural, no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G07,Absceso y granuloma intracraneal e intrarraquídeo en enfermedades clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G08,Flebitis y tromboflebitis intracraneal e intrarraquídea
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G09,Secuelas de enfermedades inflamatorias del sistema nervioso central
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40,Epilepsia
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.0,Epilepsia y síndromes epilépticos idiopáticos relacionados con localizaciones (focales) (parciales) y con ataques de inicio localizado
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.1,Epilepsia y síndromes epilépticos sintomáticos relacionados con localizaciones (focales) (parciales) y con ataques parciales simples
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.2,Epilepsia y síndromes epilépticos sintomáticos relacionados con localizaciones (focales) (parciales) y con ataques parciales complejos
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.3,Epilepsia y síndromes epilépticos idiopáticos generalizados
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.4,Otras epilepsias y síndromes epilépticos generalizados
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.5,Síndromes epilépticos especiales
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.6,"Ataques de gran mal, no especificados (con o sin pequeño mal)"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.7,"Pequeño mal, no especificado (sin ataque de gran mal)"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.8,Otras epilepsias
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G40.9,"Epilepsia, tipo no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G41,Estado de mal epiléptico
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G41.0,Estado de gran mal epiléptico
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G41.1,Estado de pequeño mal epiléptico
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G41.2,Estado de mal epiléptico parcial complejo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G41.8,Otros estados epilépticos
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G41.9,Estado de mal epiléptico de tipo no especificado
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G81,Hemiplejía
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G81.0,Hemiplejía flácida
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G81.1,Hemiplejía espástica
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G81.9,"Hemiplejía, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83,Otros síndromes paralíticos
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.0,Diplejía de los miembros superiores
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.1,Monoplejía de miembro inferior
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.2,Monoplejía de miembro superior
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.3,"Monoplejía, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.4,Síndrome de la cola de caballo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.8,Otros síndromes paralíticos especificados
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G83.9,"Síndrome paralítico, no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91,Hidrocéfalo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91.0,Hidrocéfalo comunicante
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91.1,Hidrocéfalo obstructivo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91.2,Hidrocéfalo de presión normal
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91.3,"Hidrocéfalo postraumático, sin otra especificación"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91.8,Otros tipos de hidrocéfalo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G91.9,"Hidrocéfalo, no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G92,Encefalopatía tóxica
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93,Otros trastornos del encéfalo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.0,Quiste cerebral
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.1,"Lesión cerebral anóxica, no clasificada en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.2,Hipertensión intracraneal benigna
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.3,Síndrome de fatiga postviral
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.4,Encefalopatía no especificada
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.5,Compresión del encéfalo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.6,Edema cerebral
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.7,Síndrome de Reye
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.8,Otros trastornos especificados del encéfalo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G93.9,"Trastorno del encéfalo, no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G94,Otros trastornos del encéfalo en enfermedades clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G94.0,Hidrocéfalo en enfermedades infecciosas y parasitarias
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G94.1,Hidrocéfalo en enfermedad neoplásica (C00- D48 )
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G94.2,Hidrocéfalo en otras enfermedades clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G94.8,Otros trastornos encefálicos especificados en enfermedades clasificadas en otra parte
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G95,Otras enfermedades de la médula espinal
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G95.0,Siringomielia y siringobulbia
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G95.1,Mielopatías vasculares
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G95.2,"Compresión medular, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G95.8,Otras enfermedades especificadas de la médula espinal
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G95.9,"Enfermedad de la médula espinal, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G96,Otros trastornos del sistema nervioso central
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G96.0,Pérdida de líquido cefalorraquídeo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G96.1,"Trastornos de las meninges, no clasificados en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G96.8,Otros trastornos especificados del sistema nervioso central
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,G96.9,"Trastorno del sistema nervioso central, no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67,Otras enfermedades cerebrovasculares
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.0,"Disección de arterias cerebrales, sin ruptura"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.1,"Aneurisma cerebral, sin ruptura"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.2,Aterosclerosis cerebral
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.3,Leucoencefalopatía vascular progresiva
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.4,Encefalopatía hipertensiva
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.5,Enfermedad de Moyamoya
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.6,Trombosis apiógena del sistema venoso intracraneal
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.7,"Arteritis cerebral, no clasificada en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.8,Otras enfermedades cerebrovasculares especificadas
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,I67.9,"Enfermedad cerebrovascular, no especificada"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29,Otros síntomas y signos que involucran los sistemas nervioso y osteomuscular
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.0,Tetania
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.1,Meningismo
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.2,Reflejos anormales
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.3,Postura anormal
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.4,Chasquido de la cadera
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.6,"Tendencia a caer, no clasificada en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R29.8,Otros síntomas y signos que involucran los sistemas nervioso y osteomuscular y los no especificados
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R40,"Somnolencia, estupor y coma"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R40.0,Somnolencia
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R40.1,Estupor
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R40.2,"Coma, no especificado"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R41,Otros síntomas y signos que involucran la función cognoscitiva y la conciencia
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R41.0,Desorientación no especificada
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R41.1,Amnesia anterógrada
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R41.2,Amnesia retrógrada
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R41.3,Otra amnesia
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R41.8,Otros síntomas y signos que involucran la función cognoscitiva y la conciencia y los no especificados
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R47,"Alteraciones del habla, no clasificadas en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R47.0,Disfasia y afasia
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R47.1,Disartria y anartria
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R47.8,Otras alteraciones del habla y las no especificadas
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R51,Cefalea
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R56,"Convulsiones, no clasificadas en otra parte"
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R56.0,Convulsiones febriles
+Marcador de SNC (diagnóstico),CIE-10,Para B58.8/B58.9,R56.8,Otras convulsiones y las no especificadas
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.1,"PROCEDIMIENTO DIAGNOSTICO CRANEO,CEREBRO Y MENINGE"
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.10,MONITORIZACION PRESION INTRACRANEAL
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.11,BIOPSIA MENINGE CEREBRO CERRADA [PERCUTANEA]
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.12,BIOPSIA MENINGE CEREBRO ABIERTA
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.13,BIOPSIA CEREBRO CERRADA [PERCUTANEA]
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.14,BIOPSIA CEREBRO ABIERTA
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.15,BIOPSIA CRANEO
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.16,MONITORIZACION OXIGENO INTRACRANEAL
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.17,MONITORIZACION TEMPERATURA INTRACRANEAL
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.18,PROCEDIMIENTO DIAGNOSTICO CEREBRO Y MENINGE CEREBRO OTRO
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,01.19,PROCEDIMIENTO DIAGNOSTICO CRANEO OTRO
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,03.31,PUNCION LUMBAR
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,87.03,TOMOGRAFIA AXIAL COMPUTERIZADA CABEZA
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,87.04,TOMOGRAFIA CABEZA OTRA
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,88.91,RESONANCIA MAGNETICA CEREBRO Y TRONCO CEREBRO
+Marcador de SNC (procedimiento),CIE-9-MC,Para B58.8/B58.9,88.92,RESONANCIA MAGNETICA TORAX Y MIOCARDIO
+Ventilación mecánica,CIE-9-MC,Desenlace secundario,96.70,VENTILACION MECANICA CONTINUA OTRA.NEOM
+Ventilación mecánica,CIE-9-MC,Desenlace secundario,96.71,VENTILACION MECANICA CONTINUA OTRA.INFERIOR A 96 HORAS
+Ventilación mecánica,CIE-9-MC,Desenlace secundario,96.72,VENTILACION MECANICA CONTINUA OTRA.DURANTE 96 HORAS O MAS
+Punción lumbar,CIE-9-MC,Procedimiento,03.31,PUNCION LUMBAR
+Biopsia cerebral,CIE-9-MC,Procedimiento,01.13,BIOPSIA CEREBRO CERRADA [PERCUTANEA]
+Biopsia cerebral,CIE-9-MC,Procedimiento,01.14,BIOPSIA CEREBRO ABIERTA
+Derivación ventricular,CIE-9-MC,Procedimiento,02.3,DERIVACION VENTRICULO CEREBRO EXTRACRANEAL
+Derivación ventricular,CIE-9-MC,Procedimiento,02.31,DERIVACION VENTRICULO CEREBRO A CABEZA Y CUELLO
+Derivación ventricular,CIE-9-MC,Procedimiento,02.32,DERIVACION VENTRICULO CEREBRO A APARATO CIRCULATORIO
+Derivación ventricular,CIE-9-MC,Procedimiento,02.33,DERIVACION VENTRICULO CEREBRO A CAVIDAD TORAX
+Derivación ventricular,CIE-9-MC,Procedimiento,02.34,DERIVACION VENTRICULO CEREBRO A CAVIDAD ABDOMEN
+Derivación ventricular,CIE-9-MC,Procedimiento,02.35,DERIVACION VENTRICULO CEREBRO A APARATO URINARIO
+Derivación ventricular,CIE-9-MC,Procedimiento,02.39,DERIVACION VENTRICULO CEREBRO EXTRACRANEAL.OTRA

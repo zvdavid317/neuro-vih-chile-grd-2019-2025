@@ -1,0 +1,59 @@
+termino,or,li,ls,p,analisis,n,fallecidos
+edad_cat40-59,1.35,1.05,1.74,0.021,Principal,2018,329
+edad_cat>=60,1.71,1.04,2.81,0.034,Principal,2018,329
+sexo_fMujer,1.13,0.76,1.69,0.55,Principal,2018,329
+entidad_exclToxoplasmosis cerebral,3.75,2.16,6.5,2.5e-06,Principal,2018,329
+entidad_exclCriptococosis meníngea,5.93,3.58,9.83,5.2e-12,Principal,2018,329
+entidad_exclTB del SNC,7.61,4.88,11.87,3.5e-19,Principal,2018,329
+entidad_exclLMP,3.03,1.45,6.34,0.0032,Principal,2018,329
+entidad_exclEncefalopatía por VIH,4.2,2.45,7.21,1.8e-07,Principal,2018,329
+entidad_exclMás de una entidad,5.2,3.13,8.65,2e-10,Principal,2018,329
+ingreso_urgenciaUrgencia,3.83,1.97,7.45,7.4e-05,Principal,2018,329
+periodo2020-2021,1.33,0.93,1.9,0.12,Principal,2018,329
+periodo2022-2025,0.93,0.62,1.37,0.7,Principal,2018,329
+macrozonaNorte,1.01,0.74,1.38,0.96,Principal,2018,329
+macrozonaCentro,1.12,0.74,1.71,0.59,Principal,2018,329
+macrozonaSur,0.69,0.45,1.06,0.091,Principal,2018,329
+edad_cat40-59,1.38,1.04,1.84,0.024,Toxoplasmosis estricta,1811,302
+edad_cat>=60,1.87,1.08,3.23,0.026,Toxoplasmosis estricta,1811,302
+sexo_fMujer,1.06,0.71,1.61,0.76,Toxoplasmosis estricta,1811,302
+entidad_exclToxoplasmosis cerebral,4.73,2.7,8.31,6.1e-08,Toxoplasmosis estricta,1811,302
+entidad_exclCriptococosis meníngea,6.13,3.68,10.21,3.3e-12,Toxoplasmosis estricta,1811,302
+entidad_exclTB del SNC,7.53,4.88,11.59,5.6e-20,Toxoplasmosis estricta,1811,302
+entidad_exclLMP,3.04,1.47,6.28,0.0028,Toxoplasmosis estricta,1811,302
+entidad_exclEncefalopatía por VIH,4.56,2.65,7.86,4.3e-08,Toxoplasmosis estricta,1811,302
+entidad_exclMás de una entidad,5.97,3.63,9.8,1.8e-12,Toxoplasmosis estricta,1811,302
+ingreso_urgenciaUrgencia,3.57,1.83,6.97,0.00019,Toxoplasmosis estricta,1811,302
+periodo2020-2021,1.38,0.97,1.97,0.074,Toxoplasmosis estricta,1811,302
+periodo2022-2025,0.96,0.64,1.43,0.83,Toxoplasmosis estricta,1811,302
+macrozonaNorte,1.04,0.78,1.39,0.81,Toxoplasmosis estricta,1811,302
+macrozonaCentro,1.14,0.72,1.79,0.58,Toxoplasmosis estricta,1811,302
+macrozonaSur,0.71,0.49,1.03,0.073,Toxoplasmosis estricta,1811,302
+edad_cat40-59,1.44,1.05,1.98,0.024,Excluye 2020-2021,1492,225
+edad_cat>=60,1.72,1.03,2.87,0.039,Excluye 2020-2021,1492,225
+sexo_fMujer,0.94,0.62,1.42,0.75,Excluye 2020-2021,1492,225
+entidad_exclToxoplasmosis cerebral,2.72,1.47,5.06,0.0015,Excluye 2020-2021,1492,225
+entidad_exclCriptococosis meníngea,4.96,2.84,8.66,1.7e-08,Excluye 2020-2021,1492,225
+entidad_exclTB del SNC,6.64,3.48,12.69,9.9e-09,Excluye 2020-2021,1492,225
+entidad_exclLMP,2.1,0.77,5.68,0.15,Excluye 2020-2021,1492,225
+entidad_exclEncefalopatía por VIH,3.11,1.64,5.87,0.00049,Excluye 2020-2021,1492,225
+entidad_exclMás de una entidad,4.66,2.6,8.34,2.2e-07,Excluye 2020-2021,1492,225
+ingreso_urgenciaUrgencia,3.85,1.94,7.64,0.00012,Excluye 2020-2021,1492,225
+macrozonaNorte,1.09,0.78,1.53,0.61,Excluye 2020-2021,1492,225
+macrozonaCentro,1.16,0.76,1.75,0.5,Excluye 2020-2021,1492,225
+macrozonaSur,0.63,0.39,1.02,0.062,Excluye 2020-2021,1492,225
+edad_cat40-59,1.35,1.05,1.75,0.021,65 hospitales constantes,2002,327
+edad_cat>=60,1.57,0.95,2.59,0.076,65 hospitales constantes,2002,327
+sexo_fMujer,1.15,0.77,1.72,0.5,65 hospitales constantes,2002,327
+entidad_exclToxoplasmosis cerebral,3.91,2.24,6.82,1.6e-06,65 hospitales constantes,2002,327
+entidad_exclCriptococosis meníngea,6.2,3.72,10.32,2.3e-12,65 hospitales constantes,2002,327
+entidad_exclTB del SNC,7.91,5.06,12.36,1.1e-19,65 hospitales constantes,2002,327
+entidad_exclLMP,2.95,1.39,6.25,0.0048,65 hospitales constantes,2002,327
+entidad_exclEncefalopatía por VIH,4.44,2.58,7.65,7.5e-08,65 hospitales constantes,2002,327
+entidad_exclMás de una entidad,5.47,3.27,9.13,8.3e-11,65 hospitales constantes,2002,327
+ingreso_urgenciaUrgencia,3.76,1.93,7.31,9.7e-05,65 hospitales constantes,2002,327
+periodo2020-2021,1.33,0.93,1.9,0.12,65 hospitales constantes,2002,327
+periodo2022-2025,0.93,0.63,1.38,0.71,65 hospitales constantes,2002,327
+macrozonaNorte,1,0.73,1.37,0.98,65 hospitales constantes,2002,327
+macrozonaCentro,1.13,0.74,1.71,0.57,65 hospitales constantes,2002,327
+macrozonaSur,0.69,0.44,1.07,0.1,65 hospitales constantes,2002,327

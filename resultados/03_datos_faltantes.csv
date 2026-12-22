@@ -1,0 +1,7 @@
+variable,n_faltante,n_total,pct
+edad_cat,0,2020,0
+"edad (exacta, 2019-2024)",0,1714,0
+sexo_f,0,2020,0
+ingreso_urgencia,0,2020,0
+macrozona,2,2020,0.1
+hosp_ingreso,0,2020,0

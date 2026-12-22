@@ -1,0 +1,6 @@
+caracteristica,categorias,grupos_entidad,n,prueba,esperado_minimo,p
+"Edad, mediana (RIC), 2019-2024",,7,1714,Kruskal-Wallis,,1.2e-12
+Edad <40 años,3,7,2020,Chi cuadrado,9.1,1.4e-13
+Hombres,2,7,2020,Chi cuadrado,19.5,4.7e-20
+Ingreso por urgencia,2,7,2020,Chi cuadrado,16.7,1.1e-48
+Macrozona RM,4,7,2018,Chi cuadrado,22.6,7e-07

@@ -1,0 +1,2 @@
+cohorte,casos_completos,excluidos_por_faltantes,fallecidos_modelo,parametros,eventos_por_parametro,hospitales_cluster,estadistico_c,p_global_edad_cat,p_global_sexo_f,p_global_entidad_excl,p_global_ingreso_urgencia,p_global_periodo,p_global_macrozona
+2020,2018,2,329,15,21.9,67,0.703,0.043,0.55,1.2e-20,7.4e-05,0.012,0.26
